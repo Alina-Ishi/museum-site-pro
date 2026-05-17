@@ -36,3 +36,18 @@
     transform: rotate(360deg);
   }
 }
+
+// добавлено
+
+.breadcrumbButton {
+  background: none;
+  border: none;
+  color: #2c5a7a;
+  cursor: pointer;
+  font-size: inherit;
+  padding: 0;
+  margin: 0;
+}
+.breadcrumbButton:hover {
+  text-decoration: underline;
+}
