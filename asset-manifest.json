@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/museum-site-pro/static/css/main.7327c7ec.css",
+    "main.js": "/museum-site-pro/static/js/main.08951742.js",
+    "static/js/453.1903285d.chunk.js": "/museum-site-pro/static/js/453.1903285d.chunk.js",
+    "index.html": "/museum-site-pro/index.html",
+    "main.7327c7ec.css.map": "/museum-site-pro/static/css/main.7327c7ec.css.map",
+    "main.08951742.js.map": "/museum-site-pro/static/js/main.08951742.js.map",
+    "453.1903285d.chunk.js.map": "/museum-site-pro/static/js/453.1903285d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7327c7ec.css",
+    "static/js/main.08951742.js"
+  ]
+}
